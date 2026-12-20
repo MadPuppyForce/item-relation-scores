@@ -6,6 +6,28 @@ Cet article est la version étendue de :
 
 Griffon, M., Delestre, N., Guériau, M., Zanni-Merk, C. (2026). Scores de substituabilité et de complémentarité entre items pour l'évaluation des systèmes de recommandation. *INFormatique des ORganisations et Systèmes d'Information et de Décision (INFORSID 2026)*, Toulouse, France, p. 17-32. [⟨hal-05639630⟩](https://hal.science/hal-05639630)
 
+**Différence avec l'article INFORSID 2026.** Sur le jeu de données BundleRec, les précisions et les rappels de l'IC et de nos scores (tableau 5.9 de la version étendue) diffèrent de ceux publiés dans l'article INFORSID 2026, car la préparation des données a changé entre les deux versions :
+
+* dans l'article INFORSID 2026, les scores sont calculés sur les sessions telles qu'elles sont fournies dans le jeu de données ;
+* dans la version étendue, les items sans titre sont d'abord retirés des sessions, puis les sessions qui comptent alors moins de deux items sont retirées.
+
+Ce changement vient de l'analyse qualitative des paires prédites, ajoutée dans la version étendue : pour interpréter une relation de substituabilité ou de complémentarité entre deux items, il faut connaître leur titre. Les items sans titre sont donc écartés avant le calcul des scores, afin que toutes les paires prédites puissent être examinées et que la précision et le rappel portent sur les mêmes données que cette analyse. Ce retrait écarte 1 444 items dans l'électronique, 1 952 dans l'habillement et 1 305 dans l'alimentation, et le nombre de sessions passe de 1 145 à 968, de 1 181 à 980 et de 1 161 à 1 000 (détail dans `results/BundleRec/statistiques_jeux_de_donnees.csv`).
+
+Le tableau suivant compare les résultats des deux versions :
+
+| Domaine | Méthode | Paires prédites (INFORSID 2026) | Précision (INFORSID 2026) | Paires prédites (version étendue) | Précision (version étendue) |
+|---|---|---|---|---|---|
+| Électronique | IC | 18 777 | 49,99 % | 12 686 | 73,99 % |
+| Électronique | Nos scores | 18 783 | 49,98 % | 12 709 | 73,86 % |
+| Habillement | IC | 19 697 | 43,43 % | 11 689 | 73,18 % |
+| Habillement | Nos scores | 19 699 | 43,42 % | 11 690 | 73,17 % |
+| Alimentation | IC | 18 029 | 52,48 % | 12 644 | 74,83 % |
+| Alimentation | Nos scores | 18 033 | 52,47 % | 12 667 | 74,70 % |
+
+La vérité terrain est la même dans les deux versions (9 387 paires dans l'électronique, 8 554 dans l'habillement et 9 462 dans l'alimentation), et les deux approches la retrouvent entièrement : le rappel reste de 100 %. Seul le nombre de paires prédites diminue, car les paires qui comprennent un item sans titre ne sont plus prédites. Aucune de ces paires n'appartient à la vérité terrain, puisqu'aucune offre groupée annotée ne contient d'item sans titre : le nombre de paires correctement prédites est donc inchangé et la précision augmente.
+
+Le code de ce dépôt reproduit les résultats de la version étendue, et non ceux de l'article INFORSID 2026.
+
 ---
 
 # Présentation
@@ -36,9 +58,9 @@ item-relation-scores/
 ├── README.md
 │
 ├── data/
-│   ├── INCA2/            # tables INCA2
+│   ├── INCA2/            # tables INCA2 (à télécharger)
 │   ├── BundleRec/        # tables BundleRec (à télécharger)
-│   └── README.md         # source des jeux de données et instructions de téléchargement
+│   └── README.md         # instructions de téléchargement
 │
 ├── src/
 │   └── scores/
@@ -81,9 +103,9 @@ uv sync
 
 ---
 
-# Jeux de données
+# Installation des jeux de données
 
-Le jeu de données INCA2 est fourni dans le dossier `data/INCA2/`. Le jeu de données BundleRec n'est pas inclus dans le dépôt : il doit être téléchargé depuis sa source d'origine et placé dans `data/BundleRec/`. Les sources, les fichiers utilisés et les instructions de téléchargement sont donnés dans :
+Les jeux de données INCA2 et BundleRec ne sont pas inclus dans le dépôt : ils doivent être téléchargés depuis leur source d'origine et placés dans le dossier `data/`. Les sources, les fichiers utilisés et les instructions de téléchargement sont donnés dans :
 
 ```
 data/README.md
