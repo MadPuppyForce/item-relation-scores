@@ -1,0 +1,34 @@
+aliment,rang,substitut_petit_dejeuner,score_petit_dejeuner,substitut_dejeuner,score_dejeuner
+pain,1,biscottes et panification sèche,0.11591009255178493,yaourts et assimilés,0.0030762469786860033
+pain,2,viennoiserie,0.07307542008597108,pommes de terre et apparentés,0.002883470193693976
+pain,3,gâteaux,0.031418753068237604,fruits,0.002828363022875006
+café,1,thé et infusions,0.12448132780082988,yaourts et assimilés,0.0045388900350732415
+café,2,chicorée et poudre maltée,0.06951340615690169,sodas et colas,0.0033041467041136628
+café,3,"cacao, poudres et boissons cacaotées",0.0643756050338819,fruits,0.003008135639570657
+thé et infusions,1,café,0.12448132780082988,sodas et colas,0.004887585532746823
+thé et infusions,2,"cacao, poudres et boissons cacaotées",0.06861924686192468,autres sandwichs,0.004777070063694267
+thé et infusions,3,chicorée et poudre maltée,0.05229283990345937,bière,0.004594180704441042
+"cacao, poudres et boissons cacaotées",1,chicorée et poudre maltée,0.08111702127659574,légumes secs,0.0018726591760299626
+"cacao, poudres et boissons cacaotées",2,thé et infusions,0.06861924686192468,,
+"cacao, poudres et boissons cacaotées",3,café,0.0643756050338819,,
+beurre,1,margarine,0.1391941391941392,yaourts et assimilés,0.0033418736771750027
+beurre,2,pâte chocolatée à tartiner,0.05024711696869852,margarine,0.003123828564288392
+beurre,3,fruits,0.045386533665835414,fruits,0.0028394612304332
+lait en bouteille ou en brique,1,yaourts et assimilés,0.06840551181102363,"beignets, crêpes et gaufres",0.0056657223796034
+lait en bouteille ou en brique,2,eau du robinet,0.0658864325964456,autres sandwichs,0.005012531328320802
+lait en bouteille ou en brique,3,jus de fruits (purs et à base  de concentré),0.061967213114754095,autre lait,0.004464285714285714
+vin,1,condiments d'accompagnement,0.02857142857142857,sodas et colas,0.00625
+vin,2,margarine,0.0035778175313059034,eau du robinet,0.004445322532845995
+vin,3,eau de source,0.003134796238244514,bière,0.0041928721174004195
+cidre,1,,,confiture et miel,0.003134796238244514
+cidre,2,,,sodas et colas,0.0015432098765432098
+cidre,3,,,fromages affinés,0.00019249278152069297
+pizzas,1,lait aromatisé,0.2,sandwichs baguette,0.09375
+pizzas,2,autres produits de panification,0.16666666666666666,autres sandwichs,0.051094890510948905
+pizzas,3,biscuits salés pour apéritif,0.14285714285714285,hamburgers et hot-dog,0.03715170278637771
+pommes de terre et apparentés,1,,,pâtes alimentaires,0.00914423740510697
+pommes de terre et apparentés,2,,,haricots verts et petits pois (légumes potagers),0.006823821339950372
+pommes de terre et apparentés,3,,,"mélanges de légumes, légumes préparés et autres légumes",0.0045355587808417995
+légumes tiges,1,,,bière,0.002355712603062426
+légumes tiges,2,,,confiture et miel,0.0022026431718061676
+légumes tiges,3,,,plats à base de légumes,0.0018083182640144665

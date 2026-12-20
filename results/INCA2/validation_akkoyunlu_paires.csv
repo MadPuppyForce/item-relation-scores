@@ -1,0 +1,73 @@
+jeu_de_donnees,aliment,substitut,aliment_inca2,substitut_inca2,rang_publie,score_publie,score_obtenu,rang_obtenu,ecart_absolu,dans_top3
+petit_dejeuner_dejeuner,Bread,Rusk,pain,biscottes et panification sèche,1,0.2234,0.2255406797116375,1.0,0.0021406797116375054,True
+petit_dejeuner_dejeuner,Bread,Viennoiserie,pain,viennoiserie,2,0.1359,0.13764510779436154,2.0,0.0017451077943615445,True
+petit_dejeuner_dejeuner,Bread,Cakes,pain,gâteaux,3,0.0745,0.07411167512690356,3.0,0.0003883248730964378,True
+petit_dejeuner_dejeuner,Coffee,Tea,café,thé et infusions,1,0.2799,0.2857142857142857,1.0,0.005814285714285716,True
+petit_dejeuner_dejeuner,Coffee,Cocoa,café,"cacao, poudres et boissons cacaotées",2,0.1729,0.14858490566037735,3.0,0.024315094339622645,True
+petit_dejeuner_dejeuner,Coffee,Chicory,café,chicorée et poudre maltée,3,0.1486,0.17042606516290726,2.0,0.02182606516290725,True
+petit_dejeuner_dejeuner,Tea,Coffee,thé et infusions,café,1,0.2799,0.2857142857142857,1.0,0.005814285714285716,True
+petit_dejeuner_dejeuner,Tea,Cocoa,thé et infusions,"cacao, poudres et boissons cacaotées",2,0.1721,0.15900383141762453,2.0,0.013096168582375473,True
+petit_dejeuner_dejeuner,Tea,Chicory,thé et infusions,chicorée et poudre maltée,3,0.1289,0.12406015037593984,3.0,0.004839849624060144,True
+petit_dejeuner_dejeuner,Cocoa,Chicory,"cacao, poudres et boissons cacaotées",chicorée et poudre maltée,1,0.2171,0.2059800664451827,1.0,0.011119933554817274,True
+petit_dejeuner_dejeuner,Cocoa,Coffee,"cacao, poudres et boissons cacaotées",café,2,0.1729,0.14858490566037735,3.0,0.024315094339622645,True
+petit_dejeuner_dejeuner,Cocoa,Tea,"cacao, poudres et boissons cacaotées",thé et infusions,3,0.1289,0.15900383141762453,2.0,0.030103831417624544,True
+petit_dejeuner_dejeuner,Butter,Margarine,beurre,margarine,1,0.2413,0.23684210526315788,1.0,0.004457894736842105,True
+petit_dejeuner_dejeuner,Butter,Honey/jam,beurre,confiture et miel,2,0.0924,0.09219858156028368,2.0,0.0002014184397163138,True
+petit_dejeuner_dejeuner,Butter,Chocolate spread,beurre,pâte chocolatée à tartiner,3,0.0786,0.07623888182973317,4.0,0.0023611181702668377,False
+petit_dejeuner_dejeuner,Milk,Juice,lait en bouteille ou en brique,jus de fruits (purs et à base de concentré),1,0.1409,0.14087759815242495,1.0,2.2401847575043154e-05,True
+petit_dejeuner_dejeuner,Milk,Yogurt,lait en bouteille ou en brique,yaourts et assimilés,2,0.1264,0.12023708721422523,2.0,0.006162912785774785,True
+petit_dejeuner_dejeuner,Milk,Sugar,lait en bouteille ou en brique,sucre et assimilés,3,0.1089,0.09663564781675017,5.0,0.012264352183249824,False
+petit_dejeuner_dejeuner,Wine,Sodas,vin,sodas et colas,1,0.0814,0.08196721311475409,1.0,0.0005672131147540921,True
+petit_dejeuner_dejeuner,Wine,Beer,vin,bière,2,0.0704,0.07106598984771574,2.0,0.0006659898477157367,True
+petit_dejeuner_dejeuner,Wine,Tap water,vin,eau du robinet,3,0.0412,0.047325102880658436,4.0,0.006125102880658435,False
+petit_dejeuner_dejeuner,Pizza,Sandwiches baguette,pizzas,sandwichs baguette,1,0.2429,0.24293785310734464,1.0,3.785310734463754e-05,True
+petit_dejeuner_dejeuner,Pizza,Other sandwiches,pizzas,autres sandwichs,2,0.1729,0.17692307692307693,2.0,0.004023076923076935,True
+petit_dejeuner_dejeuner,Pizza,Meals with pasta or potatoes,pizzas,plats à base de pâtes ou de pommes de terre,3,0.1513,0.14678899082568808,3.0,0.0045110091743119085,True
+petit_dejeuner_dejeuner,Potatoes,Pasta,pommes de terre et apparentés,pâtes alimentaires,1,0.1111,0.1111111111111111,1.0,1.1111111111100636e-05,True
+petit_dejeuner_dejeuner,Potatoes,Green beans,pommes de terre et apparentés,haricots verts et petits pois (légumes potagers),2,0.0922,0.08775510204081632,2.0,0.00444489795918368,True
+petit_dejeuner_dejeuner,Potatoes,Rice,pommes de terre et apparentés,riz,3,0.0602,0.06082725060827251,3.0,0.0006272506082725116,True
+petit_dejeuner,Bread,Rusk,pain,biscottes et panification sèche,1,0.3716,0.36923076923076925,1.0,0.0023692307692307346,True
+petit_dejeuner,Bread,Viennoiserie,pain,viennoiserie,2,0.201,0.20246913580246914,2.0,0.0014691358024691292,True
+petit_dejeuner,Bread,Cakes,pain,gâteaux,3,0.1243,0.12037037037037036,3.0,0.00392962962962963,True
+petit_dejeuner,Coffee,Tea,café,thé et infusions,1,0.4219,0.37910447761194027,1.0,0.042795522388059726,True
+petit_dejeuner,Coffee,Chicory,café,chicorée et poudre maltée,2,0.255,0.24187725631768953,2.0,0.013122743682310478,True
+petit_dejeuner,Coffee,Cocoa,café,"cacao, poudres et boissons cacaotées",3,0.2255,0.20559210526315788,3.0,0.019907894736842124,True
+petit_dejeuner,Tea,Coffee,thé et infusions,café,1,0.4219,0.37910447761194027,1.0,0.042795522388059726,True
+petit_dejeuner,Tea,Chicory,thé et infusions,chicorée et poudre maltée,2,0.1965,0.13948497854077252,3.0,0.05701502145922749,True
+petit_dejeuner,Tea,Cocoa,thé et infusions,"cacao, poudres et boissons cacaotées",3,0.1462,0.18082788671023964,2.0,0.03462788671023964,True
+petit_dejeuner,Cocoa,Chicory,"cacao, poudres et boissons cacaotées",chicorée et poudre maltée,1,0.2211,0.2089041095890411,1.0,0.012195890410958893,True
+petit_dejeuner,Cocoa,Coffee,"cacao, poudres et boissons cacaotées",café,2,0.2077,0.20559210526315788,2.0,0.002107894736842114,True
+petit_dejeuner,Cocoa,Tea,"cacao, poudres et boissons cacaotées",thé et infusions,3,0.1965,0.18082788671023964,3.0,0.01567211328976037,True
+petit_dejeuner,Butter,Margarine,beurre,margarine,1,0.403,0.39337474120082816,1.0,0.009625258799171865,True
+petit_dejeuner,Butter,Chocolate spread,beurre,pâte chocolatée à tartiner,2,0.124,0.11928429423459244,2.0,0.004715705765407557,True
+petit_dejeuner,Butter,Honey/jam,beurre,confiture et miel,3,0.1175,0.11648745519713262,3.0,0.001012544802867374,True
+petit_dejeuner,Milk,Yogurt,lait en bouteille ou en brique,yaourts et assimilés,1,0.1815,0.1721105527638191,1.0,0.009389447236180903,True
+petit_dejeuner,Milk,Juice,lait en bouteille ou en brique,jus de fruits (purs et à base de concentré),2,0.1504,0.15004122011541632,2.0,0.0003587798845836876,True
+petit_dejeuner,Milk,Tap water,lait en bouteille ou en brique,eau du robinet,3,0.1361,0.13569937369519833,3.0,0.00040062630480167116,True
+dejeuner,Bread,Fruits,pain,fruits,1,0.0497,0.049370764762826716,1.0,0.0003292352371732851,True
+dejeuner,Bread,Yogurt,pain,yaourts et assimilés,2,0.049,0.04778972520908005,2.0,0.0012102747909199518,True
+dejeuner,Bread,Potatoes,pain,pommes de terre et apparentés,3,0.0468,0.0472636815920398,3.0,0.00046368159203979964,True
+dejeuner,Coffee,Sodas,café,sodas et colas,1,0.065,0.06,3.0,0.0050000000000000044,True
+dejeuner,Coffee,Yogurt,café,yaourts et assimilés,2,0.0642,0.06525285481239804,1.0,0.0010528548123980436,True
+dejeuner,Coffee,Fruits,café,fruits,3,0.0633,0.06056527590847914,2.0,0.0027347240915208543,True
+dejeuner,Tea,Cakes,thé et infusions,gâteaux,1,0.0536,0.05357142857142857,1.0,2.8571428571433355e-05,True
+dejeuner,Tea,Viennoiserie,thé et infusions,viennoiserie,2,0.0417,0.04225352112676056,3.0,0.0005535211267605616,True
+dejeuner,Tea,Coffee,thé et infusions,café,3,0.0412,0.044534412955465584,2.0,0.0033344129554655835,True
+dejeuner,Cocoa,Cereal bars,chicorée et poudre maltée,barres céréalières,1,0.25,0.25,1.0,0.0,True
+dejeuner,Cocoa,Preprocessed vegetables,chicorée et poudre maltée,légumes secs préparés,2,0.0526,0.05263157894736842,2.0,3.157894736841721e-05,True
+dejeuner,Cocoa,Hamburgers,chicorée et poudre maltée,hamburgers et hot-dog,3,0.0256,0.02564102564102564,3.0,4.102564102563891e-05,True
+dejeuner,Butter,Margarine,beurre,margarine,1,0.0602,0.05995203836930456,1.0,0.00024796163069543825,True
+dejeuner,Butter,Fruits,beurre,fruits,2,0.0431,0.04342723004694836,3.0,0.00032723004694835967,True
+dejeuner,Butter,Sauces,beurre,sauces,3,0.0431,0.04500978473581213,2.0,0.0019097847358121312,True
+dejeuner,Milk,Doughnut,lait en bouteille ou en brique,"beignets, crêpes et gaufres",1,0.0869,0.09090909090909091,1.0,0.004009090909090907,True
+dejeuner,Milk,Other milk,lait en bouteille ou en brique,autre lait,2,0.0666,0.07142857142857142,2.0,0.004828571428571418,True
+dejeuner,Milk,Milk in powder,lait en bouteille ou en brique,lait concentré ou en poudre,3,0.0625,0.0,,0.0625,False
+dejeuner,Wine,Sodas,vin,sodas et colas,1,0.086,0.08664259927797834,1.0,0.0006425992779783424,True
+dejeuner,Wine,Tap water,vin,eau du robinet,2,0.0755,0.0757825370675453,2.0,0.00028253706754530206,True
+dejeuner,Wine,Beer,vin,bière,3,0.0746,0.07526881720430108,3.0,0.0006688172043010782,True
+dejeuner,Pizza,Sandwiches baguette,pizzas,sandwichs baguette,1,0.281,0.2792207792207792,1.0,0.0017792207792208248,True
+dejeuner,Pizza,Other sandwiches,pizzas,autres sandwichs,2,0.2177,0.18181818181818182,2.0,0.03588181818181818,True
+dejeuner,Pizza,Meals with pasta or potatoes,pizzas,plats à base de pâtes ou de pommes de terre,3,0.1658,0.16080402010050251,3.0,0.004995979899497488,True
+dejeuner,Potatoes,Pasta,pommes de terre et apparentés,pâtes alimentaires,1,0.1142,0.11422413793103449,1.0,2.413793103449302e-05,True
+dejeuner,Potatoes,Green beans,pommes de terre et apparentés,haricots verts et petits pois (légumes potagers),2,0.0941,0.08921161825726141,2.0,0.00488838174273859,True
+dejeuner,Potatoes,Rice,pommes de terre et apparentés,riz,3,0.0616,0.062034739454094295,3.0,0.0004347394540942934,True

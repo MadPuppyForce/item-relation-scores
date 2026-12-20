@@ -1,0 +1,10 @@
+mesure,valeur
+#Paires publiées,72
+#Paires publiées de score obtenu non nul,71
+#Paires publiées parmi nos 3 premiers substituts,68
+Écart absolu médian (paires de score obtenu non nul),0.0027
+Écart absolu moyen (paires de score obtenu non nul),0.0076
+Écart absolu maximal (paires de score obtenu non nul),0.057
+#Paires identiques à 4 décimales,8
+Coefficient de corrélation de Pearson (paires de score obtenu non nul),0.9905
+"Écart absolu médian (toutes les paires publiées, score 0 si absente)",0.003

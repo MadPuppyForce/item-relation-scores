@@ -1,0 +1,34 @@
+aliment,rang,substitut_akkoyunlu,score_akkoyunlu,substitut_IC,IC,substitut_notre_score,notre_score
+pain,1,biscottes et panification sèche,0.2255406797116375,hamburgers et hot-dog,0.011400470552966653,biscottes et panification sèche,0.024914740431981813
+pain,2,viennoiserie,0.13764510779436154,sandwichs baguette,0.09218445006269808,viennoiserie,0.017345814977973568
+pain,3,gâteaux,0.07411167512690356,céréales chocolatées,0.09698137845962582,jus de fruits (purs et à base  de concentré),0.006964641053114955
+café,1,thé et infusions,0.2857142857142857,chicorée et poudre maltée,0.07752687271153336,thé et infusions,0.03875201188560109
+café,2,chicorée et poudre maltée,0.17042606516290726,thé et infusions,0.10849896544832206,chicorée et poudre maltée,0.019324986390854653
+café,3,"cacao, poudres et boissons cacaotées",0.14858490566037735,"cacao, poudres et boissons cacaotées",0.18698510346834998,"cacao, poudres et boissons cacaotées",0.01825919824272378
+thé et infusions,1,café,0.2857142857142857,chicorée et poudre maltée,0.021665125848986305,"cacao, poudres et boissons cacaotées",0.05033763044812769
+thé et infusions,2,"cacao, poudres et boissons cacaotées",0.15900383141762453,bière,0.044538905859701265,café,0.03875201188560109
+thé et infusions,3,chicorée et poudre maltée,0.12406015037593984,hamburgers et hot-dog,0.056621268619513845,chicorée et poudre maltée,0.036954087346024636
+"cacao, poudres et boissons cacaotées",1,chicorée et poudre maltée,0.2059800664451827,huile,0.004254016496205544,chicorée et poudre maltée,0.07085714285714285
+"cacao, poudres et boissons cacaotées",2,thé et infusions,0.15900383141762453,sauces,0.005401177816271822,thé et infusions,0.05033763044812769
+"cacao, poudres et boissons cacaotées",3,café,0.14858490566037735,légumes fruits,0.008500466260827655,"céréales sucrées, glacées ou au miel",0.03464566929133858
+beurre,1,margarine,0.23684210526315788,sandwichs baguette,0.06421506789776643,margarine,0.023096663815226688
+beurre,2,confiture et miel,0.09219858156028368,barres chocolatées,0.12441669405192245,confiture et miel,0.01717580664949086
+beurre,3,sucre et assimilés,0.07682206172028891,céréales chocolatées,0.21955887185633374,jus de fruits (purs et à base  de concentré),0.012699203187250997
+lait en bouteille ou en brique,1,jus de fruits (purs et à base  de concentré),0.14087759815242495,pizzas,0.017502136787258173,jus de fruits (purs et à base  de concentré),0.05047821466524974
+lait en bouteille ou en brique,2,yaourts et assimilés,0.12023708721422523,cocktails et mélanges,0.018158466916780355,viennoiserie,0.03924646781789639
+lait en bouteille ou en brique,3,confiture et miel,0.10381184103811841,fruits au sirop,0.027936102948892854,confiture et miel,0.035882661079099
+vin,1,sodas et colas,0.08196721311475409,"céréales sucrées, glacées ou au miel",0.017845583383087706,sodas et colas,0.00644122383252818
+vin,2,bière,0.07106598984771574,pâte chocolatée à tartiner,0.028412047228337,bière,0.004160475482912333
+vin,3,autre eau,0.05396825396825397,lait en bouteille ou en brique,0.04787022964119537,eau du robinet,0.004125412541254125
+cidre,1,sodas et colas,0.006097560975609756,lait en bouteille ou en brique,0.09223348275190021,sodas et colas,0.0014947683109118087
+cidre,2,thé et infusions,0.002403846153846154,confiture et miel,0.20525887774464624,thé et infusions,0.0007251631617113851
+cidre,3,fromages affinés,0.0022624434389140274,jus de fruits (purs et à base  de concentré),0.2642839691459286,lait en bouteille ou en brique,0.0006321112515802782
+pizzas,1,sandwichs baguette,0.24293785310734464,lait en bouteille ou en brique,0.017502136787258173,sandwichs baguette,0.09292035398230089
+pizzas,2,autres sandwichs,0.17692307692307693,viennoiserie,0.045292378693946124,autres sandwichs,0.053268765133171914
+pizzas,3,plats à base de pâtes ou de pommes de terre,0.14678899082568808,aliments destinés à une alimentation particulière,0.053177476746363694,hamburgers et hot-dog,0.03715170278637771
+pommes de terre et apparentés,1,pâtes alimentaires,0.1111111111111111,céréales chocolatées,0.03785440596000813,pâtes alimentaires,0.00913320696191625
+pommes de terre et apparentés,2,haricots verts et petits pois (légumes potagers),0.08775510204081632,céréales aux fruits frais ou secs,0.03983725579600855,haricots verts et petits pois (légumes potagers),0.006815365551425031
+pommes de terre et apparentés,3,riz,0.06082725060827251,pâte chocolatée à tartiner,0.04403065114295683,"mélanges de légumes, légumes préparés et autres légumes",0.004530627038782167
+légumes tiges,1,hamburgers et hot-dog,0.03278688524590164,lait en bouteille ou en brique,0.06487235389726953,bière,0.002352941176470588
+légumes tiges,2,spiritueux et vins cuits,0.03225806451612903,viennoiserie,0.09593026938685878,plats à base de légumes,0.0018066847335140017
+légumes tiges,3,bière,0.031746031746031744,biscottes et panification sèche,0.11085058155564613,boissons aux fruits,0.0014285714285714286
