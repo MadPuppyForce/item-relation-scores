@@ -1,0 +1,22 @@
+[project]
+name = "item-relation-scores"
+version = "0.1.0"
+description = "Code de reproduction des résultats de l'article « Scores de substituabilité et de complémentarité entre items pour l'évaluation des systèmes de recommandation »."
+readme = "README.md"
+requires-python = "==3.10.12"
+authors = [
+  { name = "Marie Griffon", email = "marie.griffon27@gmail.com" }
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=2.0",
+  "networkx>=3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# expose the src/ package (scores) as an importable top-level module
+packages = ["src/scores"]
