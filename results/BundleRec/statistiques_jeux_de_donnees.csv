@@ -1,0 +1,12 @@
+mesure,electronique,habillement,alimentation
+#Sessions avant préparation,1145,1181,1161
+#Items sans titre retirés des sessions,1444,1952,1305
+#Sessions retirées (aucun item restant),102,165,94
+#Sessions retirées (un seul item restant),75,36,67
+#Offres groupées retirées,0,0,0
+#Items,3499,4487,3767
+#Sessions,968,980,1000
+#Offres groupées,1750,1910,1784
+Taille moyenne des sessions,5.13,4.88,5.11
+Taille moyenne des offres groupées,3.52,3.31,3.58
+#Paires de la vérité terrain,9387,8554,9462

@@ -1,0 +1,7 @@
+domaine,methode,paires_verite_terrain,paires_complementarite,paires_substituabilite,paires_predites,paires_correctement_predites,precision_pct,rappel_pct
+electronique,IC,9387,12686,0,12686,9387,73.99,100.0
+electronique,nos scores,9387,12686,24,12709,9387,73.86,100.0
+habillement,IC,8554,11689,0,11689,8554,73.18,100.0
+habillement,nos scores,8554,11689,1,11690,8554,73.17,100.0
+alimentation,IC,9462,12644,0,12644,9462,74.83,100.0
+alimentation,nos scores,9462,12644,25,12667,9462,74.7,100.0

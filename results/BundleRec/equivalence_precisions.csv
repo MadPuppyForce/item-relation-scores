@@ -1,0 +1,8 @@
+mesure,electronique,habillement,alimentation
+Précision de l'IC (%),73.99,73.18,74.83
+Précision de nos scores (%),73.86,73.17,74.7
+Écart : IC - nos scores (points),0.134,0.006,0.136
+Borne inférieure de l'IC à 95 % de l'écart (points),0.082,0.0,0.083
+Borne supérieure de l'IC à 95 % de l'écart (points),0.191,0.019,0.194
+Marge d'équivalence (points),1.0,1.0,1.0
+Précisions équivalentes (IC à 95 % de l'écart dans la marge),oui,oui,oui

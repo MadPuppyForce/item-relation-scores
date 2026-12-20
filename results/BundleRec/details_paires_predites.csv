@@ -1,0 +1,14 @@
+mesure,electronique,habillement,alimentation
+#Sessions,968,980,1000
+#Sessions de l'item le plus fréquent,30,5,16
+#Sessions du deuxième item le plus fréquent,27,5,15
+Plus grand produit n_x * n_y,810,25,240
+Plus petite IC observée,1.1951,39.2,4.8077
+Mêmes paires de complémentarité pour l'IC et pour notre score,oui,oui,oui
+#Paires de substituabilité (notre score),24,1,25
+#Paires de substituabilité sans co-occurrence dans une session (notre score),23,1,23
+#Paires de substituabilité de score de complémentarité non nul (notre score),1,0,2
+#Faux positifs de substituabilité (notre score),23,1,24
+#Faux positifs de substituabilité (IC),0,0,0
+#Faux positifs de complémentarité (notre score),3299,3135,3182
+#Faux positifs de complémentarité (IC),3299,3135,3182
